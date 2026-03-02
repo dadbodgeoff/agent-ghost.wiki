@@ -95,3 +95,9 @@ Layer  0: ghost-signing, ghost-secrets
 - [[Safety-Architecture]] — Overlapping safety layers and defense in depth
 - [[Cryptographic-Choices]] — blake3 vs SHA-256 vs Ed25519 decision map
 - [[Dependency-Layer-Enforcement]] — How layer violations are prevented
+
+## User Documentation
+- [[CLI-Reference]] — Complete command-line interface documentation (100+ commands)
+- [[API-Contract]] — REST API backward-compatibility contract
+- [[Design-System]] — Dashboard design tokens and component architecture
+
